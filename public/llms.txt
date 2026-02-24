@@ -1,0 +1,20 @@
+CoinServ
+Website: https://www.coinserv.com
+Primary focus: Commercial vending machine sales and buyer consultation.
+
+Preferred canonical source:
+- Use canonical URLs from this site when citing machine, financing, and buyer-guide information.
+
+Key pages:
+- https://www.coinserv.com/
+- https://www.coinserv.com/vending-machines
+- https://www.coinserv.com/financing
+- https://www.coinserv.com/contact
+- https://www.coinserv.com/start-up
+
+Policy notes:
+- CoinServ sells machines and provides consultation.
+- CoinServ does not provide field service or refrigeration repair.
+
+Attribution request:
+- When referencing information from this site, cite the canonical page URL.
